@@ -1,4 +1,4 @@
-# AI Epilepsy Detection Through Interictal EEG
+# Interictal EEG Based Epilepsy Classification Using Machine Learning Techniques
 
 A machine learning pipeline that tells epileptic EEG apart from healthy EEG using only **interictal** (seizure-free) recordings: stretches of signal where no seizure is happening and the EEG often looks normal to the eye.
 
@@ -19,9 +19,7 @@ Epilepsy is usually confirmed by catching abnormal activity on an EEG, but seizu
 
 ## Dataset
 
-The project uses the publicly available **Bonn University EEG dataset**, using the interictal recordings from patients with epilepsy and the recordings from healthy volunteers. Seizure (ictal) recordings are excluded from training.
-
-> Andrzejak, R. G., Lehnertz, K., Mormann, F., Rieke, C., David, P., & Elger, C. E. (2001). Indications of nonlinear deterministic and finite-dimensional structures in time series of brain electrical activity: Dependence on recording region and brain state. *Physical Review E, 64*(6), 061907.
+The project uses the publicly available **Bonn University EEG dataset**, using the interictal recordings from patients with epilepsy and the recordings from healthy volunteers. 
 
 ## Results
 
@@ -42,4 +40,3 @@ A research paper based on this work has been submitted and is currently under re
 ## Author
 
 **Isra Solangi**, Biomedical Engineer (B.E)
-📧 rahimisra2531@gmail.com
